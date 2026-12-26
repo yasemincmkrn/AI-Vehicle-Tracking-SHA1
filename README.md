@@ -26,7 +26,7 @@ This project uses computer vision to detect and track vehicles in traffic videos
 - PyTorch
 - OpenCV
 - ByteTrack
-- Tkinter
+- Tinter
 - Matplotlib
 - Pandas
 - Pillow
@@ -94,6 +94,13 @@ Developed as a computer vision and artificial intelligence project.
 
 License
 This project is intended for educational and development purposes.
+
 ## Dashboard Preview
 
 ![AI Vehicle Tracking Dashboard](dashboard.png)
+
+## Project Demo
+
+Watch the dashboard in action:
+
+[▶ Watch Dashboard Demo](Dashboard-demo.small.mov)
