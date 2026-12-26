@@ -94,3 +94,6 @@ Developed as a computer vision and artificial intelligence project.
 
 License
 This project is intended for educational and development purposes.
+## Dashboard Preview
+
+![AI Vehicle Tracking Dashboard](dashboard.png)
