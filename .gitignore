@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+videos/
+outputs/
+runs/
+yolov8n.pt
+
+*_backup.py
+*.mp4
+*.csv
+*.png
