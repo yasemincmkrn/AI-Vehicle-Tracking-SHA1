@@ -4,10 +4,15 @@ An AI-powered vehicle detection, tracking, and traffic monitoring application bu
 
 ---
 
-## Preview & Demo
+## Dashboard Preview
 
-* **Dashboard Preview:** `dashboard.png`
-* **Demo Video:** `Dashboard-demo.mp4` *(or `Dashboard-demo.smi`)*
+![Dashboard Preview](dashboard.png)
+
+---
+
+## Project Demo
+
+▶️ [Watch Dashboard Demo](https://drive.google.com/file/d/1h3CsLOMTtZ2LZmsVedIAkw2ariYsGAXz/view?usp=sharing)
 
 ---
 
@@ -50,7 +55,6 @@ AI-Vehicle-Tracking/
 ├── requirements.txt
 ├── README.md
 ├── dashboard.png
-├── Dashboard-demo.small.mov
 ├── videos/
 ├── outputs/
 └── yolov8n.pt
